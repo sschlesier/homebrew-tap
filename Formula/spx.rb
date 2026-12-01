@@ -10,21 +10,21 @@ class Spx < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sschlesier/spx/releases/download/v2.1.0/spx-macos-arm64"
-      sha256 "d24a571d390739269eb1c870272b91563f4b4e42fadeea01bb7a4de71ae93b97"
+      url "https://github.com/sschlesier/spx/releases/download/v2.2.0/spx-macos-arm64"
+      sha256 "6e692296b4371f925ada1294ccba9b93cf74c599f0ccff21f9aa19837c25506d"
     else
-      url "https://github.com/sschlesier/spx/releases/download/v2.1.0/spx-macos-amd64"
-      sha256 "a2c77ce2102704275a60c36a95e71fb13cd9c1b0dcfd69fdd86310c01cad220e"
+      url "https://github.com/sschlesier/spx/releases/download/v2.2.0/spx-macos-amd64"
+      sha256 "7246bc63fae67d971501b2595bff8da3f2a02374640857e9fc03e11a9aca4c77"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sschlesier/spx/releases/download/v2.1.0/spx-linux-arm64"
-      sha256 "7d30d789e0b47b86d1654f09d937538aa4d6307b7da67b3de8bc79133b058cec"
+      url "https://github.com/sschlesier/spx/releases/download/v2.2.0/spx-linux-arm64"
+      sha256 "b537a331ca7685d4b78003109833c4ba9b63b9b5c03804fa2153a752729b1755"
     else
-      url "https://github.com/sschlesier/spx/releases/download/v2.1.0/spx-linux-amd64"
-      sha256 "2be42bc9fc8fc2b13e6406ff025fa8051b376ebae9eeff9a14df9c49e689ec44"
+      url "https://github.com/sschlesier/spx/releases/download/v2.2.0/spx-linux-amd64"
+      sha256 "f48db4b51102c60debfde42f2c642b3be1b5cf7c42f070100090a6bf22100330"
     end
   end
 
